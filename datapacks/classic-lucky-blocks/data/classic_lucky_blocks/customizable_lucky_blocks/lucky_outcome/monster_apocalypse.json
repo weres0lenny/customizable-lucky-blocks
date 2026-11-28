@@ -1,0 +1,232 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:wooden_sword"
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:set_difficulty",
+        "difficulty": "hard"
+      },
+      {
+        "type": "customizable_lucky_blocks:set_time",
+        "time": 18750
+      },
+      {
+        "type": "customizable_lucky_blocks:mob_effect",
+        "mob_effect": "minecraft:slowness",
+        "duration": 600,
+        "amplifier": 4
+      },
+      {
+        "type": "customizable_lucky_blocks:mob_effect",
+        "mob_effect": "minecraft:blindness",
+        "duration": 600
+      },
+      {
+        "type": "customizable_lucky_blocks:random_choice",
+        "choices": [
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:spawn_entity",
+              "entity": "minecraft:zombie",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 20,
+                "max_inclusive": 50
+              },
+              "circle_radius_min": 8.0,
+              "circle_radius_max": 10.0
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:spawn_entity",
+              "entity": "minecraft:creeper",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 10,
+                "max_inclusive": 30
+              },
+              "circle_radius_min": 8.0,
+              "circle_radius_max": 10.0
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:sequence",
+              "effects": [
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:spider",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 15,
+                    "max_inclusive": 45
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:cave_spider",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 5,
+                    "max_inclusive": 10
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:sequence",
+              "effects": [
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:silverfish",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 15,
+                    "max_inclusive": 45
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:endermite",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 5,
+                    "max_inclusive": 10
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:spawn_entity",
+              "entity": "minecraft:guardian",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 10,
+                "max_inclusive": 30
+              },
+              "circle_radius_min": 8.0,
+              "circle_radius_max": 10.0
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:sequence",
+              "effects": [
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:zombie",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 20,
+                    "max_inclusive": 50
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:creeper",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 10,
+                    "max_inclusive": 30
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:spider",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 15,
+                    "max_inclusive": 45
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:cave_spider",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 5,
+                    "max_inclusive": 10
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:silverfish",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 15,
+                    "max_inclusive": 45
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:endermite",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 5,
+                    "max_inclusive": 10
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                },
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:guardian",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 10,
+                    "max_inclusive": 30
+                  },
+                  "circle_radius_min": 8.0,
+                  "circle_radius_max": 10.0
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

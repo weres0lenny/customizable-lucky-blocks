@@ -1,0 +1,81 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:quartz_slab",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:nether_quartz_ore",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 16,
+              "max_inclusive": 32
+            }
+          },
+          {
+            "item": "minecraft:quartz_block",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:chiseled_quartz_block",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:quartz_pillar",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:quartz_stairs",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:quartz",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 24,
+              "max_inclusive": 32
+            }
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:poof",
+        "count": 16,
+        "spread": 0.6,
+        "speed": 0.05
+      }
+    ]
+  }
+}

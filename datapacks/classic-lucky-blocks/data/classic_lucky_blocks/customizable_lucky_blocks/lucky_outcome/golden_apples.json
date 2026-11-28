@@ -1,0 +1,29 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:golden_apple",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 2,
+          "max_inclusive": 4
+        }
+      },
+      {
+        "item": "minecraft:enchanted_golden_apple",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 2
+        }
+      }
+    ]
+  }
+}

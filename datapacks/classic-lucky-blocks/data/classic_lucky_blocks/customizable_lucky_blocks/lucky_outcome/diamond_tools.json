@@ -1,0 +1,74 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_sword"
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_shovel"
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_pickaxe"
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_axe"
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_hoe"
+            }
+          ]
+        }
+      }
+    ],
+    "rolls": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "unique": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "classic_lucky_blocks:wish_treasure"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "text": "Your wish came true!",
+          "color": "aqua"
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:air",
+        "offset": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:beacon",
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:firework_rocket",
+        "count": 20,
+        "offset": [
+          0,
+          2,
+          0
+        ],
+        "circle_radius_min": 0.0,
+        "circle_radius_max": 2.0,
+        "random_firework": true
+      },
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:gold_ingot",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 20,
+              "max_inclusive": 30
+            }
+          },
+          {
+            "item": "minecraft:diamond",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 20,
+              "max_inclusive": 30
+            }
+          },
+          {
+            "item": "minecraft:emerald",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 20,
+              "max_inclusive": 30
+            }
+          },
+          {
+            "item": "minecraft:lapis_lazuli",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 20,
+              "max_inclusive": 30
+            }
+          }
+        ],
+        "offset": [
+          0,
+          8,
+          0
+        ],
+        "circle_radius_max": 2.0
+      }
+    ]
+  }
+}

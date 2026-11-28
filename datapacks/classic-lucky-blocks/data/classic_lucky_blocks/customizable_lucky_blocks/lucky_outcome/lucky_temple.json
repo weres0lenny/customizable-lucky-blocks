@@ -1,0 +1,216 @@
+{
+  "weight": 4,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:sandstone",
+        "from": [
+          -4,
+          -1,
+          -4
+        ],
+        "to": [
+          4,
+          -1,
+          4
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:sandstone",
+        "from": [
+          -4,
+          0,
+          -4
+        ],
+        "to": [
+          4,
+          4,
+          4
+        ],
+        "anchor": "player",
+        "hollow": true
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          -3,
+          0,
+          -3
+        ],
+        "to": [
+          3,
+          3,
+          3
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          0,
+          0,
+          -4
+        ],
+        "to": [
+          0,
+          2,
+          -4
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:cut_sandstone",
+        "from": [
+          -3,
+          5,
+          -3
+        ],
+        "to": [
+          3,
+          5,
+          3
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:chiseled_sandstone",
+        "from": [
+          -1,
+          6,
+          -1
+        ],
+        "to": [
+          1,
+          6,
+          1
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          -2,
+          0,
+          -2
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          0,
+          0,
+          -2
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          2,
+          0,
+          -2
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          -2,
+          0,
+          0
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          2,
+          0,
+          0
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          -2,
+          0,
+          2
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          0,
+          0,
+          2
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "anchor": "player",
+        "offset": [
+          2,
+          0,
+          2
+        ],
+        "lucky_data": {
+          "pool": "customizable_lucky_blocks:default",
+          "luck": 75
+        }
+      }
+    ]
+  }
+}

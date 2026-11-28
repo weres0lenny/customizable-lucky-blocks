@@ -1,0 +1,28 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:golden_helmet"
+      },
+      {
+        "item": "minecraft:golden_chestplate"
+      },
+      {
+        "item": "minecraft:golden_leggings"
+      },
+      {
+        "item": "minecraft:golden_boots"
+      },
+      {
+        "item": "minecraft:golden_horse_armor"
+      }
+    ]
+  }
+}

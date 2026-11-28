@@ -1,0 +1,20 @@
+{
+  "luck_influence": 0.02,
+  "default_luck": 0,
+  "disable_attached_outcomes": false,
+  "include_outcomes": [],
+  "exclude_outcomes": [
+    "customizable_lucky_blocks:diamond_jackpot",
+    "customizable_lucky_blocks:treasure_chest_loot",
+    "customizable_lucky_blocks:golden_feast",
+    "customizable_lucky_blocks:friendly_companion",
+    "customizable_lucky_blocks:lucky_pillar",
+    "customizable_lucky_blocks:cake_party",
+    "customizable_lucky_blocks:wandering_surprise",
+    "customizable_lucky_blocks:speed_boost",
+    "customizable_lucky_blocks:anvil_trap",
+    "customizable_lucky_blocks:creeper_ambush",
+    "customizable_lucky_blocks:tnt_surprise",
+    "customizable_lucky_blocks:storm_strike"
+  ]
+}

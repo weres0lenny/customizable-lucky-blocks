@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "customizable_lucky_blocks",
+	"version": "${version}",
+	"name": "Customizable Lucky Blocks",
+	"description": "Standalone, block-only Fabric 26.3 Lucky Block mod featuring datapack-driven pools, pool inheritance, extensible conditions & effects, Java addon events, and a bundled Classic Lucky Blocks pack.",
+	"authors": [
+		"weres0lenny"
+	],
+	"contact": {
+		"homepage": "https://github.com/weres0lenny/customizable-lucky-blocks",
+		"sources": "https://github.com/weres0lenny/customizable-lucky-blocks",
+		"issues": "https://github.com/weres0lenny/customizable-lucky-blocks/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/customizable_lucky_blocks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.customizableluckyblocks.CustomizableLuckyBlocks"
+		],
+		"client": [
+			"com.customizableluckyblocks.client.CustomizableLuckyBlocksClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

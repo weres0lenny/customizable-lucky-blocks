@@ -1,0 +1,152 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:jukebox"
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:random_choice",
+        "choices": [
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_11"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_13"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_blocks"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_chirp"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_far"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_mall"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_mellohi"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_stal"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_strad"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_wait"
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:music_disc_ward"
+                }
+              ]
+            }
+          }
+        ],
+        "rolls": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 3
+        }
+      }
+    ]
+  }
+}

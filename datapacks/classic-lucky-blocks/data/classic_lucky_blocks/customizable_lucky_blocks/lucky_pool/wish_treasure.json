@@ -1,0 +1,7 @@
+{
+  "luck_influence": 0.02,
+  "default_luck": 0,
+  "disable_attached_outcomes": false,
+  "include_outcomes": [],
+  "exclude_outcomes": []
+}

@@ -1,0 +1,34 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:wolf",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 5,
+          "max_inclusive": 10
+        },
+        "circle_radius_min": 3.0,
+        "circle_radius_max": 3.0,
+        "tame_to_player": true,
+        "sitting": true,
+        "random_collar_color": true
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:heart",
+        "count": 20,
+        "spread": 1.5,
+        "speed": 0.05
+      }
+    ]
+  }
+}

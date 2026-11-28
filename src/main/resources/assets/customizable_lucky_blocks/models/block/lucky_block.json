@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "customizable_lucky_blocks:block/lucky_block"
+  }
+}

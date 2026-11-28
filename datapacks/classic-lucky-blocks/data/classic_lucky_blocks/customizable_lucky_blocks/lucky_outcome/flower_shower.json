@@ -1,0 +1,97 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:dandelion",
+              "count": 64
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:poppy",
+              "count": 64
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:blue_orchid",
+              "count": 64
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:allium",
+              "count": 64
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:azure_bluet",
+              "count": 64
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:pink_tulip",
+              "count": 64
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:oxeye_daisy",
+              "count": 64
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

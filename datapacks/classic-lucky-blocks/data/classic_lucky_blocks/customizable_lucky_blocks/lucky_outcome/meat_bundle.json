@@ -1,0 +1,157 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:porkchop",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "item": "minecraft:cooked_porkchop",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:salmon",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "item": "minecraft:cooked_salmon",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:beef",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "item": "minecraft:cooked_beef",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:chicken",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "item": "minecraft:cooked_chicken",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:mutton",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "item": "minecraft:cooked_mutton",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:rabbit",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "item": "minecraft:cooked_rabbit",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

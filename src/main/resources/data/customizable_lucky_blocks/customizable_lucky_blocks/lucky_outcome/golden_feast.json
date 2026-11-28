@@ -1,0 +1,33 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:golden_apple",
+            "count": 2
+          },
+          {
+            "item": "minecraft:golden_carrot",
+            "count": 6
+          },
+          {
+            "item": "minecraft:bread",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:entity.generic.eat"
+      }
+    ]
+  }
+}

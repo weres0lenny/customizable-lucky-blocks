@@ -1,0 +1,187 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:stone_bricks",
+        "from": [
+          -1,
+          -1,
+          -1
+        ],
+        "to": [
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:cobblestone",
+        "from": [
+          -1,
+          0,
+          -1
+        ],
+        "to": [
+          1,
+          0,
+          1
+        ],
+        "hollow": true
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          1,
+          1,
+          -1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          -1,
+          2,
+          -1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          1,
+          2,
+          -1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          -1,
+          2,
+          1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cobblestone_wall",
+        "offset": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:stone_brick_slab",
+        "from": [
+          -1,
+          3,
+          -1
+        ],
+        "to": [
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "offset": [
+          0,
+          -2,
+          0
+        ],
+        "lucky_data": {
+          "pool": "classic_lucky_blocks:wish_potato",
+          "luck": 100
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:oak_pressure_plate",
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "text": "A wishing well? Maybe you should throw in a coin...",
+          "color": "yellow"
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:gold_nugget",
+            "components": {
+              "minecraft:item_name": {
+                "text": "Coin",
+                "color": "gold",
+                "italic": false
+              }
+            }
+          }
+        ],
+        "anchor": "player"
+      }
+    ]
+  }
+}

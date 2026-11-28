@@ -1,0 +1,54 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "classic_lucky_blocks:wish_death"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "text": "Your death wish came true!",
+          "color": "dark_red"
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:air",
+        "offset": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:beacon",
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:tnt",
+        "count": 20,
+        "offset": [
+          0,
+          7,
+          0
+        ],
+        "fuse": 50,
+        "launch": {
+          "min_speed": 0.4,
+          "max_speed": 0.8,
+          "min_pitch_deg": 50.0,
+          "max_pitch_deg": 85.0
+        }
+      }
+    ]
+  }
+}

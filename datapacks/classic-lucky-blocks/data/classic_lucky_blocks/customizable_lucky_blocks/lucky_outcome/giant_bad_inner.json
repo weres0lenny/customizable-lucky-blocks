@@ -1,0 +1,96 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "classic_lucky_blocks:giant_bad"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 5,
+        "effect": {
+          "type": "customizable_lucky_blocks:place_block",
+          "block": "minecraft:black_wool",
+          "offset": [
+            0,
+            0,
+            -1
+          ]
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 10,
+        "effect": {
+          "type": "customizable_lucky_blocks:fill_blocks",
+          "block": "minecraft:black_wool",
+          "from": [
+            -1,
+            -1,
+            -1
+          ],
+          "to": [
+            1,
+            1,
+            -1
+          ]
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 15,
+        "effect": {
+          "type": "customizable_lucky_blocks:fill_blocks",
+          "block": "minecraft:black_wool",
+          "from": [
+            -2,
+            -2,
+            -1
+          ],
+          "to": [
+            2,
+            2,
+            -1
+          ]
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 20,
+        "effect": {
+          "type": "customizable_lucky_blocks:sequence",
+          "effects": [
+            {
+              "type": "customizable_lucky_blocks:fill_blocks",
+              "block": "minecraft:air",
+              "from": [
+                -3,
+                -2,
+                -1
+              ],
+              "to": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "type": "customizable_lucky_blocks:spawn_entity",
+              "entity": "minecraft:tnt",
+              "count": 15,
+              "fuse": 50,
+              "launch": {
+                "min_speed": 0.45,
+                "max_speed": 0.85,
+                "min_pitch_deg": 50.0,
+                "max_pitch_deg": 85.0
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

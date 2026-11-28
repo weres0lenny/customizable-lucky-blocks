@@ -1,0 +1,141 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:sequence",
+          "effects": [
+            {
+              "type": "customizable_lucky_blocks:place_block",
+              "block": "customizable_lucky_blocks:lucky_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ],
+              "rotate_with_player": true,
+              "lucky_data": {
+                "pool": "customizable_lucky_blocks:default",
+                "luck": 100
+              }
+            },
+            {
+              "type": "customizable_lucky_blocks:place_block",
+              "block": "minecraft:oak_sign",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "rotate_with_player": true,
+              "sign_lines": [
+                {
+                  "text": "",
+                  "italic": false
+                },
+                {
+                  "text": "One is lucky.",
+                  "italic": false
+                },
+                {
+                  "text": "One is not.",
+                  "italic": false
+                },
+                {
+                  "text": "",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "customizable_lucky_blocks:place_block",
+              "block": "customizable_lucky_blocks:lucky_block",
+              "offset": [
+                1,
+                0,
+                0
+              ],
+              "rotate_with_player": true,
+              "lucky_data": {
+                "pool": "customizable_lucky_blocks:default",
+                "luck": -100
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:sequence",
+          "effects": [
+            {
+              "type": "customizable_lucky_blocks:place_block",
+              "block": "customizable_lucky_blocks:lucky_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ],
+              "rotate_with_player": true,
+              "lucky_data": {
+                "pool": "customizable_lucky_blocks:default",
+                "luck": -100
+              }
+            },
+            {
+              "type": "customizable_lucky_blocks:place_block",
+              "block": "minecraft:oak_sign",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "rotate_with_player": true,
+              "sign_lines": [
+                {
+                  "text": "",
+                  "italic": false
+                },
+                {
+                  "text": "One is lucky.",
+                  "italic": false
+                },
+                {
+                  "text": "One is not.",
+                  "italic": false
+                },
+                {
+                  "text": "",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "customizable_lucky_blocks:place_block",
+              "block": "customizable_lucky_blocks:lucky_block",
+              "offset": [
+                1,
+                0,
+                0
+              ],
+              "rotate_with_player": true,
+              "lucky_data": {
+                "pool": "customizable_lucky_blocks:default",
+                "luck": 100
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

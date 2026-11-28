@@ -1,0 +1,60 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "classic_lucky_blocks:wish_potato"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "text": "Your wish came true! (If you like potatoes)",
+          "color": "yellow"
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:air",
+        "offset": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:beacon",
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:potato",
+            "count": 128
+          },
+          {
+            "item": "minecraft:baked_potato",
+            "count": 64
+          },
+          {
+            "item": "minecraft:poisonous_potato",
+            "count": 32
+          }
+        ],
+        "offset": [
+          0,
+          8,
+          0
+        ],
+        "circle_radius_max": 2.0
+      }
+    ]
+  }
+}

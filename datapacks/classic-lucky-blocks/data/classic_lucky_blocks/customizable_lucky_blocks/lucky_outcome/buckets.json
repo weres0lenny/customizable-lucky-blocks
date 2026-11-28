@@ -1,0 +1,45 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:bucket",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 2
+        }
+      },
+      {
+        "item": "minecraft:water_bucket",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 2
+        }
+      },
+      {
+        "item": "minecraft:lava_bucket",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 2
+        }
+      },
+      {
+        "item": "minecraft:milk_bucket",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 2
+        }
+      }
+    ]
+  }
+}

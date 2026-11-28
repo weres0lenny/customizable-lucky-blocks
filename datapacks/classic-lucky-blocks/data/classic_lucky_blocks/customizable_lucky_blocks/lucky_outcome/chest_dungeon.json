@@ -1,0 +1,13 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:place_block",
+    "block": "minecraft:chest",
+    "loot_table": "minecraft:chests/simple_dungeon"
+  }
+}

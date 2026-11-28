@@ -1,0 +1,134 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "classic_lucky_blocks:giant_good"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 5,
+        "effect": {
+          "type": "customizable_lucky_blocks:place_block",
+          "block": "minecraft:black_wool",
+          "offset": [
+            0,
+            0,
+            -1
+          ]
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 10,
+        "effect": {
+          "type": "customizable_lucky_blocks:fill_blocks",
+          "block": "minecraft:black_wool",
+          "from": [
+            -1,
+            -1,
+            -1
+          ],
+          "to": [
+            1,
+            1,
+            -1
+          ]
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 15,
+        "effect": {
+          "type": "customizable_lucky_blocks:fill_blocks",
+          "block": "minecraft:black_wool",
+          "from": [
+            -2,
+            -2,
+            -1
+          ],
+          "to": [
+            2,
+            2,
+            -1
+          ]
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:delay",
+        "ticks": 20,
+        "effect": {
+          "type": "customizable_lucky_blocks:sequence",
+          "effects": [
+            {
+              "type": "customizable_lucky_blocks:fill_blocks",
+              "block": "minecraft:air",
+              "from": [
+                -3,
+                -2,
+                -1
+              ],
+              "to": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "type": "customizable_lucky_blocks:sequence",
+              "effects": [
+                {
+                  "type": "customizable_lucky_blocks:spawn_entity",
+                  "entity": "minecraft:firework_rocket",
+                  "count": 50,
+                  "spread": 3.0,
+                  "random_firework": true
+                },
+                {
+                  "type": "customizable_lucky_blocks:give_items",
+                  "items": [
+                    {
+                      "item": "minecraft:iron_ingot",
+                      "count": {
+                        "type": "minecraft:uniform",
+                        "min_inclusive": 16,
+                        "max_inclusive": 24
+                      }
+                    },
+                    {
+                      "item": "minecraft:gold_ingot",
+                      "count": {
+                        "type": "minecraft:uniform",
+                        "min_inclusive": 16,
+                        "max_inclusive": 24
+                      }
+                    },
+                    {
+                      "item": "minecraft:diamond",
+                      "count": {
+                        "type": "minecraft:uniform",
+                        "min_inclusive": 16,
+                        "max_inclusive": 24
+                      }
+                    },
+                    {
+                      "item": "minecraft:emerald",
+                      "count": {
+                        "type": "minecraft:uniform",
+                        "min_inclusive": 16,
+                        "max_inclusive": 24
+                      }
+                    }
+                  ],
+                  "circle_radius_max": 2.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

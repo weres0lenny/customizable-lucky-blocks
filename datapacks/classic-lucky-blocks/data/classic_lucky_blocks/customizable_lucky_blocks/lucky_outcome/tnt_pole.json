@@ -1,0 +1,117 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          0,
+          50,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:redstone_block",
+        "offset": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          10,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          15,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          20,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          25,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          30,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          35,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          40,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          45,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:tnt",
+        "offset": [
+          0,
+          50,
+          0
+        ]
+      }
+    ]
+  }
+}

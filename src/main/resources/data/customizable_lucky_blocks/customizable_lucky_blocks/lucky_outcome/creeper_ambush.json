@@ -1,0 +1,30 @@
+{
+  "weight": 8,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:creeper",
+        "count": 2,
+        "spread": 1.5
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:entity.creeper.primed"
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.creeper_ambush",
+          "color": "red"
+        },
+        "overlay": true
+      }
+    ]
+  }
+}

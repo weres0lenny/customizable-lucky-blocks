@@ -1,0 +1,33 @@
+{
+  "weight": 10,
+  "luck": -1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:set_difficulty",
+        "difficulty": "hard"
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:witch"
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:bat",
+        "count": 64,
+        "offset": [
+          0,
+          1,
+          0
+        ],
+        "circle_radius_min": 0.0,
+        "circle_radius_max": 1.5
+      }
+    ]
+  }
+}

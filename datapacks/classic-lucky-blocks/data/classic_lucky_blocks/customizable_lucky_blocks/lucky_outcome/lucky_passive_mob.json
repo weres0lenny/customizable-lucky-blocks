@@ -1,0 +1,91 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:pig",
+          "custom_name": {
+            "text": "Lucky Pig",
+            "color": "yellow",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:cow",
+          "custom_name": {
+            "text": "Lucky Cow",
+            "color": "yellow",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:chicken",
+          "custom_name": {
+            "text": "Lucky Chicken",
+            "color": "yellow",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:sheep",
+          "custom_name": {
+            "text": "Lucky Sheep",
+            "color": "yellow",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:rabbit",
+          "custom_name": {
+            "text": "Lucky Rabbit",
+            "color": "yellow",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:squid",
+          "custom_name": {
+            "text": "Unlucky Squid",
+            "color": "yellow",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      }
+    ]
+  }
+}

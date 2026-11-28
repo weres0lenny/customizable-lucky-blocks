@@ -1,0 +1,25 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:leather_helmet"
+      },
+      {
+        "item": "minecraft:leather_chestplate"
+      },
+      {
+        "item": "minecraft:leather_leggings"
+      },
+      {
+        "item": "minecraft:leather_boots"
+      }
+    ]
+  }
+}

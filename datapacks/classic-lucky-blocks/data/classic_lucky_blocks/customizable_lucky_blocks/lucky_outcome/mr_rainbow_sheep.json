@@ -1,0 +1,62 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:spawn_entity",
+    "entity": "minecraft:sheep",
+    "count": 16,
+    "circle_radius_min": 4.0,
+    "circle_radius_max": 4.0,
+    "custom_name": {
+      "text": "",
+      "extra": [
+        {
+          "text": "M",
+          "color": "red"
+        },
+        {
+          "text": "r",
+          "color": "gold"
+        },
+        {
+          "text": ". ",
+          "color": "yellow"
+        },
+        {
+          "text": "R",
+          "color": "green"
+        },
+        {
+          "text": "a",
+          "color": "dark_green"
+        },
+        {
+          "text": "i",
+          "color": "aqua"
+        },
+        {
+          "text": "n",
+          "color": "dark_aqua"
+        },
+        {
+          "text": "b",
+          "color": "dark_purple"
+        },
+        {
+          "text": "o",
+          "color": "light_purple"
+        },
+        {
+          "text": "w",
+          "color": "gold"
+        }
+      ]
+    },
+    "custom_name_visible": true,
+    "random_sheep_color": true
+  }
+}

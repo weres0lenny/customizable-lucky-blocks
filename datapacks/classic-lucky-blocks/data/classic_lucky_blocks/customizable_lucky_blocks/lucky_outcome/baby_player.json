@@ -1,0 +1,43 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:spawn_entity",
+    "entity": "minecraft:armor_stand",
+    "custom_name": {
+      "text": "Baby {player}"
+    },
+    "custom_name_visible": true,
+    "face_player": true,
+    "nbt": {
+      "Small": true,
+      "NoBasePlate": true,
+      "ShowArms": true
+    },
+    "equipment": {
+      "mainhand": {
+        "item": "minecraft:stone_pickaxe"
+      },
+      "head": {
+        "item": "minecraft:player_head",
+        "player_head": true
+      },
+      "chest": {
+        "item": "minecraft:leather_chestplate",
+        "random_dyed_color": true
+      },
+      "legs": {
+        "item": "minecraft:leather_leggings",
+        "random_dyed_color": true
+      },
+      "feet": {
+        "item": "minecraft:leather_boots",
+        "random_dyed_color": true
+      }
+    }
+  }
+}

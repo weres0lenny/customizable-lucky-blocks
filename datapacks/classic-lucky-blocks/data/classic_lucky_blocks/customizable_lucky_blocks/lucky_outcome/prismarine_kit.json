@@ -1,0 +1,73 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:prismarine",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:prismarine_bricks",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:dark_prismarine",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:sea_lantern",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 4,
+              "max_inclusive": 8
+            }
+          },
+          {
+            "item": "minecraft:prismarine_shard",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 15,
+              "max_inclusive": 30
+            }
+          },
+          {
+            "item": "minecraft:prismarine_crystals",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 10,
+              "max_inclusive": 20
+            }
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:splash",
+        "count": 20,
+        "spread": 0.6,
+        "speed": 0.05
+      }
+    ]
+  }
+}

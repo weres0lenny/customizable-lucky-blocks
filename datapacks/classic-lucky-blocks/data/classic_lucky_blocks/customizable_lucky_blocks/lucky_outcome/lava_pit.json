@@ -1,0 +1,58 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          -1,
+          -20,
+          -1
+        ],
+        "to": [
+          1,
+          0,
+          1
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:lava",
+        "from": [
+          -1,
+          -20,
+          -1
+        ],
+        "to": [
+          1,
+          -20,
+          1
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:cobweb",
+        "from": [
+          -1,
+          -19,
+          -1
+        ],
+        "to": [
+          1,
+          -19,
+          1
+        ],
+        "anchor": "player"
+      }
+    ]
+  }
+}

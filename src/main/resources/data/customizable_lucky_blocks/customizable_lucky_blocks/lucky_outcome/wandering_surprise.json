@@ -1,0 +1,32 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:wandering_trader",
+        "count": 1,
+        "spread": 0.4
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:trader_llama",
+        "count": 2,
+        "spread": 1.2
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.wandering_surprise",
+          "color": "aqua"
+        },
+        "overlay": true
+      }
+    ]
+  }
+}

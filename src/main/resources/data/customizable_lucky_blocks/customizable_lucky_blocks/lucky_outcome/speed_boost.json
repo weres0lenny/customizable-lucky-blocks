@@ -1,0 +1,36 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:mob_effect",
+        "mob_effect": "minecraft:speed",
+        "duration": 600,
+        "amplifier": 1
+      },
+      {
+        "type": "customizable_lucky_blocks:mob_effect",
+        "mob_effect": "minecraft:jump_boost",
+        "duration": 600,
+        "amplifier": 1
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:happy_villager",
+        "anchor": "player",
+        "count": 20,
+        "spread": 0.8
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:entity.player.levelup",
+        "anchor": "player"
+      }
+    ]
+  }
+}

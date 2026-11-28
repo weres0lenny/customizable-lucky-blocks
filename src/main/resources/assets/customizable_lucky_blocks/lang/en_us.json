@@ -1,0 +1,16 @@
+{
+  "block.customizable_lucky_blocks.lucky_block": "Lucky Block",
+  "item.customizable_lucky_blocks.lucky_block": "Lucky Block",
+  "entity.customizable_lucky_blocks.lucky_projectile": "Lucky Projectile",
+  "itemGroup.customizable_lucky_blocks.main": "Customizable Lucky Blocks",
+  "tooltip.customizable_lucky_blocks.pool": "Pool: %s",
+  "tooltip.customizable_lucky_blocks.luck": "Luck: %s",
+  "outcome.customizable_lucky_blocks.diamond_jackpot": "Diamond Jackpot!",
+  "outcome.customizable_lucky_blocks.friendly_companion.name": "Lucky Pup",
+  "outcome.customizable_lucky_blocks.cake_party": "Have a celebratory cake!",
+  "outcome.customizable_lucky_blocks.wandering_surprise": "A wandering visitor has arrived!",
+  "outcome.customizable_lucky_blocks.anvil_trap": "Watch your head!",
+  "outcome.customizable_lucky_blocks.creeper_ambush": "Watch out! Ambush!",
+  "outcome.customizable_lucky_blocks.tnt_surprise": "Run! Explosive surprise!",
+  "outcome.customizable_lucky_blocks.storm_strike": "The sky grows angry!"
+}

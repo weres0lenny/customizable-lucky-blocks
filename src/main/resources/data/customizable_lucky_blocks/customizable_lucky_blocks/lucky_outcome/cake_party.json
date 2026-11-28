@@ -1,0 +1,30 @@
+{
+  "weight": 12,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:cake"
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:happy_villager",
+        "count": 16,
+        "spread": 0.6
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.cake_party",
+          "color": "light_purple"
+        },
+        "overlay": true
+      }
+    ]
+  }
+}

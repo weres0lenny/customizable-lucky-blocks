@@ -1,0 +1,60 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:spawn_entity",
+    "entity": "minecraft:pig",
+    "nbt": {
+      "id": "minecraft:pig",
+      "Passengers": [
+        {
+          "id": "minecraft:pig",
+          "Passengers": [
+            {
+              "id": "minecraft:pig",
+              "Passengers": [
+                {
+                  "id": "minecraft:pig",
+                  "Passengers": [
+                    {
+                      "id": "minecraft:pig",
+                      "Passengers": [
+                        {
+                          "id": "minecraft:pig",
+                          "Passengers": [
+                            {
+                              "id": "minecraft:pig",
+                              "Passengers": [
+                                {
+                                  "id": "minecraft:pig",
+                                  "Passengers": [
+                                    {
+                                      "id": "minecraft:villager",
+                                      "VillagerData": {
+                                        "profession": "minecraft:nitwit",
+                                        "type": "minecraft:plains",
+                                        "level": 1
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

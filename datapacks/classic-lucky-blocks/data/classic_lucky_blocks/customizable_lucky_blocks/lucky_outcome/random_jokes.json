@@ -1,0 +1,64 @@
+{
+  "weight": 10,
+  "luck": -1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:clock",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "You're wasting your time",
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:tropical_fish",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "I'm funny",
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:pufferfish",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "Oooooh!",
+                  "italic": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llaura",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llauretta",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llavender",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llinda",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llisa",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llouise",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llucy",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:spawn_entity",
+          "entity": "minecraft:llama",
+          "count": 8,
+          "circle_radius_min": 4.0,
+          "circle_radius_max": 4.0,
+          "custom_name": {
+            "text": "Llydia",
+            "color": "dark_purple",
+            "bold": true
+          },
+          "custom_name_visible": true
+        }
+      }
+    ]
+  }
+}

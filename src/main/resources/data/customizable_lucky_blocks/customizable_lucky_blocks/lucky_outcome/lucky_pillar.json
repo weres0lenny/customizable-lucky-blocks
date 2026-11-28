@@ -1,0 +1,33 @@
+{
+  "weight": 6,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:gold_block",
+        "from": [0, 0, 0],
+        "to": [0, 2, 0]
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:emerald_block",
+        "offset": [0, 3, 0]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:totem_of_undying",
+        "count": 24,
+        "spread": 0.8
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:entity.player.levelup"
+      }
+    ]
+  }
+}

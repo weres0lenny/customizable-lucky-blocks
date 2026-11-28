@@ -1,0 +1,74 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:set_difficulty",
+        "difficulty": "hard"
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:bat",
+        "nbt": {
+          "Silent": true,
+          "active_effects": [
+            {
+              "id": "minecraft:invisibility",
+              "duration": 100000,
+              "amplifier": 1,
+              "show_particles": false
+            }
+          ],
+          "Passengers": [
+            {
+              "id": "minecraft:skeleton_horse",
+              "Tame": true,
+              "Passengers": [
+                {
+                  "id": "minecraft:skeleton",
+                  "CustomName": {
+                    "text": "Ghostly Horseman",
+                    "color": "gray",
+                    "bold": true
+                  },
+                  "CustomNameVisible": true,
+                  "HandItems": [
+                    {
+                      "id": "minecraft:bow",
+                      "count": 1
+                    },
+                    {}
+                  ],
+                  "ArmorItems": [
+                    {
+                      "id": "minecraft:chainmail_boots",
+                      "count": 1
+                    },
+                    {
+                      "id": "minecraft:chainmail_leggings",
+                      "count": 1
+                    },
+                    {
+                      "id": "minecraft:chainmail_chestplate",
+                      "count": 1
+                    },
+                    {
+                      "id": "minecraft:chainmail_helmet",
+                      "count": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

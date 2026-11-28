@@ -1,0 +1,25 @@
+{
+  "weight": 12,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:drop_loot",
+        "loot_table": "minecraft:chests/simple_dungeon",
+        "rolls": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 2
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:block.chest.open"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:stone_sword"
+      },
+      {
+        "item": "minecraft:stone_shovel"
+      },
+      {
+        "item": "minecraft:stone_pickaxe"
+      },
+      {
+        "item": "minecraft:stone_axe"
+      },
+      {
+        "item": "minecraft:stone_hoe"
+      }
+    ]
+  }
+}

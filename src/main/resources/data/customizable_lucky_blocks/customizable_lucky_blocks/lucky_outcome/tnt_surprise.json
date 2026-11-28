@@ -1,0 +1,30 @@
+{
+  "weight": 8,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:tnt",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 3
+        },
+        "spread": 0.8
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.tnt_surprise",
+          "color": "red"
+        },
+        "overlay": true
+      }
+    ]
+  }
+}

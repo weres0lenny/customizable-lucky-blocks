@@ -1,0 +1,52 @@
+{
+  "weight": 6,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:diamond",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 5
+            }
+          },
+          {
+            "item": "minecraft:emerald",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            }
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:totem_of_undying",
+        "count": 24,
+        "spread": 0.7,
+        "speed": 0.15
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:entity.player.levelup"
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.diamond_jackpot",
+          "color": "aqua"
+        },
+        "overlay": true
+      }
+    ]
+  }
+}

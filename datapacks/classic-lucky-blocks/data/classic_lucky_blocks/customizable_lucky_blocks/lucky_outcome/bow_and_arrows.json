@@ -1,0 +1,24 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:bow"
+      },
+      {
+        "item": "minecraft:arrow",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 16,
+          "max_inclusive": 32
+        }
+      }
+    ]
+  }
+}

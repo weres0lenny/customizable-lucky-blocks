@@ -1,0 +1,817 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:random_choice",
+        "choices": [
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:random_choice",
+              "choices": [
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:white_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:orange_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:magenta_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:light_blue_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:yellow_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:lime_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:pink_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:gray_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:light_gray_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:cyan_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:purple_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:blue_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:brown_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:green_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:red_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:black_wool",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:random_choice",
+              "choices": [
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:white_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:orange_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:magenta_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:light_blue_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:yellow_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:lime_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:pink_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:gray_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:light_gray_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:cyan_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:purple_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:blue_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:brown_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:green_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:red_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:black_terracotta",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:random_choice",
+              "choices": [
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:white_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:orange_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:magenta_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:light_blue_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:yellow_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:lime_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:pink_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:gray_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:light_gray_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:cyan_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:purple_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:blue_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:brown_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:green_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:red_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "weight": 1,
+                  "effect": {
+                    "type": "customizable_lucky_blocks:give_items",
+                    "items": [
+                      {
+                        "item": "minecraft:black_dye",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min_inclusive": 32,
+                          "max_inclusive": 64
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:happy_villager",
+        "count": 24,
+        "spread": 0.9,
+        "speed": 0.05
+      }
+    ]
+  }
+}

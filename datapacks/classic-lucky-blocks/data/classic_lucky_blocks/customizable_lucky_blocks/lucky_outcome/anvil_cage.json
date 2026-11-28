@@ -1,0 +1,91 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:iron_bars",
+        "from": [
+          -1,
+          0,
+          -1
+        ],
+        "to": [
+          1,
+          3,
+          1
+        ],
+        "anchor": "player",
+        "hollow": true
+      },
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          0,
+          35,
+          0
+        ],
+        "anchor": "player"
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:oak_sign",
+        "anchor": "player",
+        "offset": [
+          0,
+          1,
+          -1
+        ],
+        "rotate_with_player": true,
+        "sign_lines": [
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "Look up.",
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:anvil",
+        "offset": [
+          0,
+          34,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:anvil",
+        "offset": [
+          0,
+          35,
+          0
+        ]
+      }
+    ]
+  }
+}

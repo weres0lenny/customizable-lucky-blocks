@@ -1,0 +1,31 @@
+{
+  "weight": 8,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:lightning",
+        "anchor": "player",
+        "visual_only": false
+      },
+      {
+        "type": "customizable_lucky_blocks:explode",
+        "power": 2.0,
+        "fire": false,
+        "block_interaction": "tnt"
+      },
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.storm_strike",
+          "color": "dark_red"
+        },
+        "overlay": true
+      }
+    ]
+  }
+}

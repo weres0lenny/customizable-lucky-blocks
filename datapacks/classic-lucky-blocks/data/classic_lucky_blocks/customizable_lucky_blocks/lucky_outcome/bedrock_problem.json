@@ -1,0 +1,45 @@
+{
+  "weight": 10,
+  "luck": -1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:bedrock"
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:oak_sign",
+        "offset": [
+          0,
+          1,
+          0
+        ],
+        "rotate_with_player": true,
+        "sign_lines": [
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "Well, there's",
+            "italic": false
+          },
+          {
+            "text": "your problem.",
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:yellow_wool",
+        "from": [
+          -3,
+          0,
+          2
+        ],
+        "to": [
+          3,
+          6,
+          8
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          -1,
+          5,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          0,
+          5,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          1,
+          5,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          -1,
+          4,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          1,
+          4,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          1,
+          3,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          0,
+          3,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          0,
+          2,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:white_wool",
+        "offset": [
+          0,
+          1,
+          2
+        ],
+        "rotate_with_player": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "customizable_lucky_blocks:lucky_block",
+        "offset": [
+          0,
+          2,
+          3
+        ],
+        "rotate_with_player": true,
+        "lucky_data": {
+          "pool": "classic_lucky_blocks:giant_good",
+          "luck": 100
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:lever",
+        "offset": [
+          0,
+          2,
+          1
+        ],
+        "properties": {
+          "face": "wall",
+          "facing": "north",
+          "powered": "false"
+        },
+        "rotate_with_player": true
+      }
+    ]
+  }
+}

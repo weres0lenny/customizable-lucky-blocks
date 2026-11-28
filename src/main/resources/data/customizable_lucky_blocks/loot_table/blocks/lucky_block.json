@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": "minecraft:tool/can_silk_touch",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "include": [
+              "customizable_lucky_blocks:lucky_data"
+            ],
+            "source": "block_entity"
+          },
+          "name": "customizable_lucky_blocks:lucky_block"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "customizable_lucky_blocks:blocks/lucky_block"
+}

@@ -1,0 +1,196 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:spawn_entity",
+    "entity": "minecraft:villager",
+    "custom_name": {
+      "text": "Hero Villager",
+      "color": "blue",
+      "bold": true
+    },
+    "custom_name_visible": true,
+    "villager_setup": {
+      "profession": "minecraft:weaponsmith",
+      "villager_type": "minecraft:jungle",
+      "level": 3,
+      "trades": [
+        {
+          "buy_item": "minecraft:diamond",
+          "buy_count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 20,
+            "max_inclusive": 25
+          },
+          "sell": {
+            "item": "minecraft:diamond_sword",
+            "components": {
+              "minecraft:custom_name": {
+                "text": "Hero's Sword",
+                "color": "blue",
+                "bold": true,
+                "italic": false
+              }
+            },
+            "random_enchantments": {
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              }
+            }
+          },
+          "max_uses": 1
+        },
+        {
+          "buy_item": "minecraft:diamond",
+          "buy_count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 20,
+            "max_inclusive": 25
+          },
+          "sell": {
+            "item": "minecraft:bow",
+            "components": {
+              "minecraft:custom_name": {
+                "text": "Hero's Bow",
+                "color": "blue",
+                "bold": true,
+                "italic": false
+              }
+            },
+            "random_enchantments": {
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              }
+            }
+          },
+          "max_uses": 1
+        },
+        {
+          "buy_item": "minecraft:diamond",
+          "buy_count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 10,
+            "max_inclusive": 15
+          },
+          "sell": {
+            "item": "minecraft:fishing_rod",
+            "components": {
+              "minecraft:custom_name": {
+                "text": "Hero's Fishing Rod",
+                "color": "blue",
+                "bold": true,
+                "italic": false
+              }
+            },
+            "random_enchantments": {
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              }
+            }
+          },
+          "max_uses": 1
+        },
+        {
+          "buy_item": "minecraft:diamond",
+          "buy_count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 10,
+            "max_inclusive": 15
+          },
+          "sell": {
+            "item": "minecraft:potion",
+            "components": {
+              "minecraft:custom_name": {
+                "text": "Hero's Potion",
+                "color": "blue",
+                "bold": true,
+                "italic": false
+              },
+              "minecraft:potion_contents": {
+                "potion": "minecraft:fire_resistance",
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "duration": 3600,
+                    "amplifier": 1
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "duration": 3600,
+                    "amplifier": 1
+                  },
+                  {
+                    "id": "minecraft:regeneration",
+                    "duration": 2400,
+                    "amplifier": 1
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "duration": 3600,
+                    "amplifier": 1
+                  }
+                ]
+              }
+            }
+          },
+          "max_uses": 1
+        },
+        {
+          "buy_item": "minecraft:diamond",
+          "buy_count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          },
+          "sell": {
+            "item": "minecraft:splash_potion",
+            "components": {
+              "minecraft:custom_name": {
+                "text": "Evil Potion",
+                "color": "dark_red",
+                "bold": true,
+                "italic": false
+              },
+              "minecraft:potion_contents": {
+                "potion": "minecraft:harming",
+                "custom_effects": [
+                  {
+                    "id": "minecraft:poison",
+                    "duration": 600,
+                    "amplifier": 1
+                  },
+                  {
+                    "id": "minecraft:weakness",
+                    "duration": 900,
+                    "amplifier": 1
+                  },
+                  {
+                    "id": "minecraft:slowness",
+                    "duration": 900,
+                    "amplifier": 1
+                  },
+                  {
+                    "id": "minecraft:wither",
+                    "duration": 400,
+                    "amplifier": 0
+                  }
+                ]
+              }
+            }
+          },
+          "max_uses": 1
+        }
+      ]
+    }
+  }
+}

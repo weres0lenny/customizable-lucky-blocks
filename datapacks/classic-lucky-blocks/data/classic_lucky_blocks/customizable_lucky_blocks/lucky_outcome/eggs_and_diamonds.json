@@ -1,0 +1,39 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:egg",
+        "count": 40,
+        "launch": {
+          "min_speed": 0.45,
+          "max_speed": 0.75,
+          "min_pitch_deg": 60.0,
+          "max_pitch_deg": 88.0
+        }
+      },
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:diamond",
+            "count": 20
+          }
+        ],
+        "launch": {
+          "min_speed": 0.5,
+          "max_speed": 0.85,
+          "min_pitch_deg": 60.0,
+          "max_pitch_deg": 88.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:fishing_rod"
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:random_choice",
+        "choices": [
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:cod",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 10,
+                    "max_inclusive": 20
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:pufferfish",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 10,
+                    "max_inclusive": 20
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:salmon",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 10,
+                    "max_inclusive": 20
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "weight": 1,
+            "effect": {
+              "type": "customizable_lucky_blocks:give_items",
+              "items": [
+                {
+                  "item": "minecraft:tropical_fish",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 10,
+                    "max_inclusive": 20
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

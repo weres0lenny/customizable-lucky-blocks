@@ -1,0 +1,41 @@
+{
+  "weight": 8,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:wolf",
+        "count": 1,
+        "custom_name": {
+          "translate": "outcome.customizable_lucky_blocks.friendly_companion.name",
+          "color": "gold"
+        },
+        "glowing": true
+      },
+      {
+        "type": "customizable_lucky_blocks:give_items",
+        "items": [
+          {
+            "item": "minecraft:bone",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:heart",
+        "count": 16,
+        "spread": 0.6
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:entity.experience_orb.pickup"
+      }
+    ]
+  }
+}

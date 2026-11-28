@@ -1,0 +1,60 @@
+{
+  "weight": 10,
+  "luck": -2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:set_difficulty",
+        "difficulty": "hard"
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_entity",
+        "entity": "minecraft:zombie",
+        "custom_name": {
+          "text": "Bob",
+          "color": "blue",
+          "bold": true
+        },
+        "custom_name_visible": true,
+        "drop_chance": 0.35,
+        "equipment": {
+          "mainhand": {
+            "item": "minecraft:diamond_sword",
+            "random_enchantments": {
+              "count": 4
+            }
+          },
+          "head": {
+            "item": "minecraft:diamond_helmet",
+            "random_enchantments": {
+              "count": 4
+            }
+          },
+          "chest": {
+            "item": "minecraft:diamond_chestplate",
+            "random_enchantments": {
+              "count": 4
+            }
+          },
+          "legs": {
+            "item": "minecraft:diamond_leggings",
+            "random_enchantments": {
+              "count": 4
+            }
+          },
+          "feet": {
+            "item": "minecraft:diamond_boots",
+            "random_enchantments": {
+              "count": 4
+            }
+          }
+        }
+      }
+    ]
+  }
+}

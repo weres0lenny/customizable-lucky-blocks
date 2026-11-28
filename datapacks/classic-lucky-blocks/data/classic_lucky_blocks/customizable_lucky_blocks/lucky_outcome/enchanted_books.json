@@ -1,0 +1,29 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:enchanted_book",
+        "count": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 7,
+          "max_inclusive": 10
+        },
+        "random_enchantments": {
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          },
+          "stored": true
+        }
+      }
+    ]
+  }
+}

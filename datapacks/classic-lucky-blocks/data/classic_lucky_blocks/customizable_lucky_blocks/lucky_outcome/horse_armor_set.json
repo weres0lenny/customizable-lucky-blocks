@@ -1,0 +1,22 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:iron_horse_armor"
+      },
+      {
+        "item": "minecraft:golden_horse_armor"
+      },
+      {
+        "item": "minecraft:diamond_horse_armor"
+      }
+    ]
+  }
+}

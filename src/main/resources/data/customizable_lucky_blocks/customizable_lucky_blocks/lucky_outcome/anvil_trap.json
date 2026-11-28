@@ -1,0 +1,39 @@
+{
+  "weight": 10,
+  "luck": -1,
+  "pools": [
+    "customizable_lucky_blocks:default"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:message",
+        "text": {
+          "translate": "outcome.customizable_lucky_blocks.anvil_trap",
+          "color": "red"
+        },
+        "overlay": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:anvil",
+        "anchor": "player",
+        "offset": [0, 8, 0],
+        "replace_only_air": true
+      },
+      {
+        "type": "customizable_lucky_blocks:place_block",
+        "block": "minecraft:anvil",
+        "anchor": "player",
+        "offset": [0, 9, 0],
+        "replace_only_air": true
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:block.anvil.place",
+        "anchor": "player"
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "weight": 10,
+  "luck": 2,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:random_choice",
+    "choices": [
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_helmet",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "Hero's Helmet",
+                  "color": "blue",
+                  "bold": true,
+                  "italic": false
+                }
+              },
+              "random_enchantments": {
+                "count": {
+                  "type": "minecraft:uniform",
+                  "min_inclusive": 4,
+                  "max_inclusive": 6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_chestplate",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "Hero's Chestplate",
+                  "color": "blue",
+                  "bold": true,
+                  "italic": false
+                }
+              },
+              "random_enchantments": {
+                "count": {
+                  "type": "minecraft:uniform",
+                  "min_inclusive": 4,
+                  "max_inclusive": 6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_leggings",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "Hero's Leggings",
+                  "color": "blue",
+                  "bold": true,
+                  "italic": false
+                }
+              },
+              "random_enchantments": {
+                "count": {
+                  "type": "minecraft:uniform",
+                  "min_inclusive": 4,
+                  "max_inclusive": 6
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "weight": 1,
+        "effect": {
+          "type": "customizable_lucky_blocks:give_items",
+          "items": [
+            {
+              "item": "minecraft:diamond_boots",
+              "components": {
+                "minecraft:custom_name": {
+                  "text": "Hero's Boots",
+                  "color": "blue",
+                  "bold": true,
+                  "italic": false
+                }
+              },
+              "random_enchantments": {
+                "count": {
+                  "type": "minecraft:uniform",
+                  "min_inclusive": 4,
+                  "max_inclusive": 6
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "rolls": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "unique": true
+  }
+}

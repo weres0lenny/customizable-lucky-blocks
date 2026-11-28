@@ -1,0 +1,47 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:sequence",
+    "effects": [
+      {
+        "type": "customizable_lucky_blocks:fill_blocks",
+        "block": "minecraft:air",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          0,
+          7,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:spawn_falling_block",
+        "block": "minecraft:iron_block",
+        "offset": [
+          0,
+          7,
+          0
+        ]
+      },
+      {
+        "type": "customizable_lucky_blocks:particles",
+        "particle": "minecraft:large_smoke",
+        "count": 150,
+        "spread": 1.2,
+        "speed": 0.05
+      },
+      {
+        "type": "customizable_lucky_blocks:sound",
+        "sound": "minecraft:block.fire.extinguish"
+      }
+    ]
+  }
+}

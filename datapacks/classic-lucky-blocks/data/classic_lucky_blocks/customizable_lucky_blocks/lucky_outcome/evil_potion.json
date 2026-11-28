@@ -1,0 +1,54 @@
+{
+  "weight": 10,
+  "luck": 1,
+  "pools": [
+    "customizable_lucky_blocks:default",
+    "classic_lucky_blocks:classic"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:give_items",
+    "items": [
+      {
+        "item": "minecraft:splash_potion",
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Evil Potion",
+            "color": "dark_red",
+            "bold": true,
+            "italic": false
+          },
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming",
+            "custom_effects": [
+              {
+                "id": "minecraft:poison",
+                "duration": 900,
+                "amplifier": 1
+              },
+              {
+                "id": "minecraft:weakness",
+                "duration": 1200,
+                "amplifier": 1
+              },
+              {
+                "id": "minecraft:slowness",
+                "duration": 1200,
+                "amplifier": 2
+              },
+              {
+                "id": "minecraft:blindness",
+                "duration": 400,
+                "amplifier": 0
+              },
+              {
+                "id": "minecraft:wither",
+                "duration": 400,
+                "amplifier": 0
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

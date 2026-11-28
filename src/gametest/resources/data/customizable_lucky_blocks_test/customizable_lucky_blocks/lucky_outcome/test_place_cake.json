@@ -1,0 +1,11 @@
+{
+  "weight": 10,
+  "luck": 0,
+  "pools": [
+    "customizable_lucky_blocks_test:cake_test"
+  ],
+  "effect": {
+    "type": "customizable_lucky_blocks:place_block",
+    "block": "minecraft:cake"
+  }
+}
